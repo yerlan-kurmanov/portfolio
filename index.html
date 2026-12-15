@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#252525">
+  <meta name="description" content="Kurmanov Yerlan, UX/UI designer. Portfolio of web, mobile and SaaS projects in banking, logistics, energy and e-commerce." data-ru-content="Ерлан Курманов, UX/UI-дизайнер. Сайты, мобильные приложения и SaaS-сервисы для банков, логистики, энергетики и электронной коммерции.">
+  <title>Kurmanov Yerlan — UX/UI Designer</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <script src="laser.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a href="#home" class="brand" aria-label="Portfolio home" data-ru-aria-label="На главную"><img src="assets/logo.svg" alt="" width="24" height="24"><span><b>Port</b>folio</span></a>
+      <nav aria-label="Main" data-ru-aria-label="Основное меню">
+        <a href="#home" aria-current="page" data-ru="Главная">Home</a>
+        <a href="#work" data-ru="Мои работы">My Work</a>
+        <a href="#certificates" data-ru="Сертификаты">Certificates</a>
+      </nav>
+      <div class="header-actions">
+        <div class="languages" role="group" aria-label="Language" data-ru-aria-label="Язык">
+          <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">Eng</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="ru" lang="ru" aria-label="Русский" aria-pressed="false">Рус</button>
+        </div>
+        <button type="button" class="contact" aria-haspopup="dialog" aria-controls="contacts" data-ru="Связаться">Contact Me</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page" id="home" aria-labelledby="name">
+      <div class="hero">
+        <img class="texture" src="assets/texture.webp" width="3840" height="2400" alt="">
+        <div class="wrap stage">
+          <div class="horse"><img src="assets/horse.svg" alt=""></div>
+          <div class="mark" aria-hidden="true">
+            <div class="mark-face">
+              <img src="assets/monogram.svg" width="425" height="425" alt="">
+              <canvas hidden></canvas>
+            </div>
+          </div>
+          <div class="intro">
+            <p class="hello" data-reveal data-ru="Привет, я">Hey, I’m</p>
+            <h1 id="name" translate="no" data-ru="Ерлан Курманов">Kurmanov Yerlan</h1>
+            <p class="role" data-ru="UX/UI-дизайнер">UX/UI Designer</p>
+            <p class="summary" data-reveal data-ru="Проектирую интерфейсы сайтов, мобильных приложений и SaaS-сервисов.">I design interfaces for websites, mobile apps, and SaaS products.</p>
+            <a class="primary" href="#work"><span data-ru="Мои работы">My Work</span> <img src="assets/arrow.svg" width="24" height="24" alt=""></a>
+          </div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="wrap metrics">
+          <p><strong><span class="count">18</span> <span data-ru="лет">years</span></strong> <span data-ru="в дизайне">in design</span></p>
+          <p><strong><span class="count">4</span>+ <span data-ru="года">years</span></strong> <span data-ru="в UX/UI">in UX/UI</span></p>
+          <p><strong data-ru="Веб- и мобильные">Web and mobile</strong> <span data-ru="платформы">platforms</span></p>
+        </div>
+      </div>
+      <section class="wrap expertise" aria-labelledby="expertise">
+        <h2 id="expertise" data-ru="Моя экспертиза">My expertise</h2>
+        <div class="audience"><p data-ru="Для кого я проектирую">Who I design for</p><b>B2C · B2B · B2G</b></div>
+        <div class="grid">
+          <article>
+            <h3 data-ru="Опыт в отраслях">Industry experience</h3>
+            <ul class="industries">
+              <li data-ru="Банки и финтех">Banking &amp; fintech</li><li data-ru="Логистика">Logistics</li><li data-ru="Энергетика">Energy</li><li data-ru="Электронная коммерция">E-commerce</li>
+            </ul>
+          </article>
+          <article>
+            <h3 data-ru="Навыки">Design skills</h3>
+            <ul class="tags">
+              <li data-ru="Дизайн интерфейсов">UI Design</li><li data-ru="UX-исследования">UX Research</li><li data-ru="Прототипирование">Prototyping</li>
+              <li data-ru="Разработка с ИИ">AI-Assisted Coding</li><li data-ru="Дизайн-системы">Design Systems</li><li data-ru="Графический дизайн">Graphic Design</li>
+            </ul>
+          </article>
+          <article>
+            <h3 data-ru="Инструменты">Tools</h3>
+            <ul class="tags">
+              <li>Figma</li><li>Miro</li><li>CorelDRAW</li><li>Photoshop</li><li>Illustrator</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </section>
+    <section id="work" class="page" aria-labelledby="work-heading">
+      <h1 id="work-heading" class="reader" data-ru="Мои работы">My Work</h1>
+      <div class="work-wrap">
+        <div class="work-tabs" role="tablist" aria-label="Portfolio categories" data-ru-aria-label="Категории работ">
+          <a id="tab-ui" role="tab" href="#work" aria-controls="work-ui" aria-selected="true" data-ru="UX/UI-дизайн">UX/UI Design</a>
+          <a id="tab-graphic" role="tab" href="#work/graphic" aria-controls="work-graphic" aria-selected="false" tabindex="-1" data-ru="Графика">Graphic Design</a>
+          <a id="tab-print" role="tab" href="#work/print" aria-controls="work-print" aria-selected="false" tabindex="-1" data-ru="Печать и наружная реклама">Printing and Outdoor Advertising</a>
+        </div>
+      </div>
+      <div id="work-ui" role="tabpanel" aria-labelledby="tab-ui">
+        <figure><figcaption class="case-label" style="left:11.3530%;top:2.8791cqw;width:22.7692%;text-align:left;--paper:#252525"><h2 data-ru="Лендинг">Landing page</h2><p data-ru="Выгоды партнёрства&#10;с Казпочтой">Benefits of partnering<br>with QazPost</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 667"><img decoding="async" width="1636" height="667" src="assets/ui-01.webp" alt="QazPost · Landing page about the benefits of partnering with QazPost" data-ru-alt="QazPost · Лендинг о преимуществах партнёрства с Казпочтой"></button></figure>
+        <figure><figcaption class="case-label" style="left:33.8194%;top:3.9890cqw;width:32.4572%;text-align:center;--paper:#252525"><h2 data-ru="Админпанель">Administrative panel</h2><p data-ru="Управление маркетплейсом">Marketplace administration system</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1104"><img decoding="async" width="1636" height="1104" src="assets/ui-02.webp" alt="QazPost · Marketplace administration panel" data-ru-alt="QazPost · Панель управления маркетплейсом"></button></figure>
+        <figure><figcaption class="case-label alabs-label"><h2 data-ru="Корпоративный портал">Corporate portal</h2><p data-ru="Сервис для общения,&#10;совместной работы&#10;и управления задачами">Team communication,<br>collaboration, and<br>task management</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 949"><img decoding="async" width="1636" height="949" src="assets/ui-03.webp" alt="alabs · Corporate portal" data-ru-alt="alabs · Корпоративный портал"></button></figure>
+        <figure><figcaption class="case-label" style="left:23.6727%;top:6.5372cqw;width:52.7506%;text-align:center;--paper:#252525"><h2 data-ru="Балансирующий рынок электроэнергии">Electricity Balancing Market System</h2><p data-ru="Портал для управления энергосистемой">Portal for energy management</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1490"><img loading="lazy" decoding="async" width="1636" height="1490" src="assets/ui-04.webp" alt="Electricity Balancing Market System · Portal for energy management" data-ru-alt="Балансирующий рынок электроэнергии · Портал для управления энергосистемой"></button></figure>
+        <figure><figcaption class="case-label" style="left:11.3518%;top:16.5666cqw;width:37.5306%;text-align:left;--paper:#2c2c2c"><h2>BCC.KZ | Compliance</h2><p data-ru="Контроль комплаенс-рисков">Monitoring and control of compliance risk</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1020"><img loading="lazy" decoding="async" width="1636" height="1020" src="assets/ui-05.webp" alt="BCC.KZ | Compliance · Monitoring and control of compliance risk" data-ru-alt="BCC.KZ | Compliance · Контроль комплаенс-рисков"></button></figure>
+        <figure><figcaption class="case-label" style="left:23.7033%;top:12.4354cqw;width:52.6895%;text-align:center;--paper:#252525"><h2>MunaiSat.kz</h2><p data-ru="Площадка для оптовой торговли нефтепродуктами">Platform for wholesale trading in petroleum products</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1480"><img loading="lazy" decoding="async" width="1636" height="1480" src="assets/ui-06.webp" alt="MunaiSat.kz · Platform for wholesale trading in petroleum products" data-ru-alt="MunaiSat.kz · Оптовая торговля нефтепродуктами"></button></figure>
+        <figure><figcaption class="case-label" style="left:61.0561%;top:17.7149cqw;width:25.2290%;text-align:left;--paper:#252525"><h2>BOORA</h2><p data-ru="Автоматизация&#10;грузоперевозок">Cargo transportation<br>automation platform</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1470"><img loading="lazy" decoding="async" width="1636" height="1470" src="assets/ui-07.webp" alt="BOORA · Cargo transportation automation platform" data-ru-alt="BOORA · Автоматизация грузоперевозок"></button></figure>
+        <figure><figcaption class="case-label" style="left:21.1055%;top:7.7114cqw;width:57.8851%;text-align:center;--paper:#252525"><h2 data-ru="Национальная информационная система промышленности">National Industrial Information System</h2><p data-ru="Единая система с актуальными данными&#10;обо всех этапах производства">A centralized system with up-to-date information<br>on all stages of the production process</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1310"><img loading="lazy" decoding="async" width="1636" height="1310" src="assets/ui-08.webp" alt="National Industrial Information System · Production processes" data-ru-alt="Национальная информационная система промышленности · Производственные процессы"></button></figure>
+        <figure><figcaption class="case-label" style="left:11.0377%;top:19.7239cqw;width:31.6624%;text-align:left;--paper:#2c2c2c"><h2>MID Investment</h2><p data-ru="Национальная цифровая&#10;инвестиционная платформа">National Digital<br>Investment Platform</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 975"><img loading="lazy" decoding="async" width="1636" height="975" src="assets/ui-09.webp" alt="MID Investment · National Digital Investment Platform" data-ru-alt="MID Investment · Национальная цифровая инвестиционная платформа"></button></figure>
+        <figure><figcaption class="case-label" style="left:31.4356%;top:6.8010cqw;width:37.2249%;text-align:center;--paper:#252525"><h2>MID SOU</h2><p data-ru="Портал государственных услуг&#10;МИД Республики Казахстан">Public services portal of Kazakhstan’s<br>Ministry of Foreign Affairs</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1305"><img loading="lazy" decoding="async" width="1636" height="1305" src="assets/ui-10.webp" alt="MID SOU · Public services portal of Kazakhstan’s Ministry of Foreign Affairs" data-ru-alt="MID SOU · Портал государственных услуг МИД Республики Казахстан"></button></figure>
+        <figure><figcaption class="case-label zakkup-label"><h2>ZAKKUP.KZ</h2><p data-ru="Поиск и покупка&#10;стройматериалов">Find and buy<br>building materials</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1295"><img loading="lazy" decoding="async" width="1636" height="1295" src="assets/zakkup.svg" alt="ZAKKUP.KZ · Find and buy building materials" data-ru-alt="ZAKKUP.KZ · Поиск и покупка стройматериалов"></button></figure>
+        <figure><figcaption class="case-label" style="left:37.8231%;top:5.8103cqw;width:24.4499%;text-align:center;--paper:#252525"><h2>EKAP</h2><p data-ru="Единая информационная система">Unified information system</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1235"><img loading="lazy" decoding="async" width="1636" height="1235" src="assets/ui-12.webp" alt="EKAP · Unified information system" data-ru-alt="EKAP · Единая информационная система"></button></figure>
+        <figure><figcaption class="case-label" style="left:21.3805%;top:7.3350cqw;width:57.3350%;text-align:center;--paper:#252525"><h2>HR-Recruiting</h2><p data-ru="Платформа для автоматизации подбора персонала">Platform for automating recruitment and selection</p></figcaption><span aria-hidden="true" class="role-label applicant"><span data-ru="Соискатель">Applicant</span></span><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1250"><img loading="lazy" decoding="async" width="1636" height="1250" src="assets/ui-13.webp" alt="HR-Recruiting · Applicant" data-ru-alt="HR-Recruiting · Соискатель"></button></figure>
+        <figure><span aria-hidden="true" class="role-label recruiter"><span data-ru="Рекрутер">Recruiter</span></span><figcaption class="reader" data-ru="HR-Recruiting · Рекрутер">HR-Recruiting · Recruiter</figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1025"><img loading="lazy" decoding="async" width="1636" height="1025" src="assets/ui-14.webp" alt="HR-Recruiting · Recruiter" data-ru-alt="HR-Recruiting · Рекрутер"></button></figure>
+        <figure><figcaption class="case-label" style="left:37.8231%;top:2.3839cqw;width:24.4499%;text-align:center;--paper:#252525"><h2>PROPUSK</h2><p data-ru="Единая информационная система">Unified information system</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1205"><img loading="lazy" decoding="async" width="1636" height="1205" src="assets/ui-15.webp" alt="PROPUSK · Unified information system" data-ru-alt="PROPUSK · Единая информационная система"></button></figure>
+        <figure><figcaption class="case-label" style="left:11.3530%;top:14.4254cqw;width:31.6624%;text-align:left;--paper:#252525"><h2 data-ru="Логистика">Logistics</h2><p data-ru="Модуль управления посылками">Parcel Management Module</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1090"><img loading="lazy" decoding="async" width="1636" height="1090" src="assets/ui-16.webp" alt="Air Astana · Parcel Management Module" data-ru-alt="Air Astana · Модуль управления посылками"></button></figure>
+        <figure><figcaption class="case-label" style="left:33.9417%;top:5.5623cqw;width:32.2127%;text-align:center;--paper:#252525"><h2>SEDA</h2><p data-ru="Анализ данных в сфере образования">System for Education Data Analysis</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1450"><img loading="lazy" decoding="async" width="1636" height="1450" src="assets/ui-17.webp" alt="SEDA · System for Education Data Analysis" data-ru-alt="SEDA · Анализ данных в сфере образования"></button></figure>
+        <figure><figcaption class="case-label" style="left:11.0024%;top:9.0465cqw;width:31.6624%;text-align:left;--paper:#2c2c2c"><h2>Qoldau</h2><p data-ru="Панель администратора">Admin panel</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 945"><img loading="lazy" decoding="async" width="1636" height="945" src="assets/ui-18.webp" alt="Qoldau · Admin panel" data-ru-alt="Qoldau · Панель администратора"></button></figure>
+        <figure><figcaption class="case-label" style="left:34.5529%;top:1.3447cqw;width:30.9902%;text-align:center;--paper:#252525"><h2>Kcell Business</h2><p data-ru="Цифровые сервисы для бизнеса">Business Digital Services Platform</p></figcaption><button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1636 / 1255"><img loading="lazy" decoding="async" width="1636" height="1255" src="assets/ui-19.webp" alt="Kcell Business · Business Digital Services Platform" data-ru-alt="Kcell Business · Цифровые сервисы для бизнеса"></button></figure>
+      </div>
+      <div id="work-graphic" class="work-wrap" role="tabpanel" aria-labelledby="tab-graphic" hidden>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 639"><img decoding="async" width="605" height="639" src="assets/graphic-01.webp" alt="Optic6 · Eyewear flyer" data-ru-alt="Optic6 · Рекламная листовка салона оптики"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 639"><img decoding="async" width="605" height="639" src="assets/graphic-02.webp" alt="Vmeste · Restaurant promotion" data-ru-alt="Vmeste · Реклама ресторана"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 876"><img decoding="async" width="1226" height="876" src="assets/graphic-03.webp" alt="Restaurant menus · Print collection" data-ru-alt="Печатные меню ресторанов"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 404"><img loading="lazy" decoding="async" width="605" height="404" src="assets/graphic-04.webp" alt="Kyz uzatu invitation" data-ru-alt="Приглашение на қыз ұзату"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 404"><img loading="lazy" decoding="async" width="605" height="404" src="assets/graphic-05.webp" alt="Wedding invitation" data-ru-alt="Приглашение на свадьбу"></button>
+        </div>
+        <div class="work-row" style="--cols:187fr 188fr 188fr 188fr 188fr 187fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:187 / 439"><img loading="lazy" decoding="async" width="187" height="439" src="assets/graphic-06.webp" alt="Event banner" data-ru-alt="Баннер для мероприятия"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:188 / 439"><img loading="lazy" decoding="async" width="188" height="439" src="assets/graphic-07.webp" alt="GrootBerg menu banner" data-ru-alt="GrootBerg · Баннер с меню"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:188 / 439"><img loading="lazy" decoding="async" width="188" height="439" src="assets/graphic-08.webp" alt="Conference and banquet venue" data-ru-alt="Площадка для конференций и банкетов"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:188 / 439"><img loading="lazy" decoding="async" width="188" height="439" src="assets/graphic-09.webp" alt="Seminar banner" data-ru-alt="Баннер для семинара"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:188 / 439"><img loading="lazy" decoding="async" width="188" height="439" src="assets/graphic-10.webp" alt="Restaurant event banner" data-ru-alt="Баннер для мероприятия в ресторане"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:187 / 439"><img loading="lazy" decoding="async" width="187" height="439" src="assets/graphic-11.webp" alt="Product promotion banner" data-ru-alt="Рекламный баннер продукта"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 1338"><img loading="lazy" decoding="async" width="605" height="1338" src="assets/graphic-12.webp" alt="Aykun Hotel · Accommodation and dining" data-ru-alt="Aykun Hotel · Проживание и питание"></button>
+          <div class="work-stack">
+            <div class="work-pair">
+              <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:294 / 430"><img loading="lazy" decoding="async" width="294" height="430" src="assets/graphic-13a.webp" alt="Leya · Apartment advertising" data-ru-alt="Leya · Реклама квартир"></button>
+              <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:294 / 430"><img loading="lazy" decoding="async" width="294" height="430" src="assets/graphic-13b.webp" alt="Leya · Residential floor plans" data-ru-alt="Leya · Планировки квартир"></button>
+            </div>
+            <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 440"><img loading="lazy" decoding="async" width="605" height="440" src="assets/graphic-14.webp" alt="Leya · Residential calendar" data-ru-alt="Leya · Календарь жилого комплекса"></button>
+            <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 437"><img loading="lazy" decoding="async" width="605" height="437" src="assets/graphic-15.webp" alt="Leya · City development calendar" data-ru-alt="Leya · Календарь городской застройки"></button>
+          </div>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 429"><img loading="lazy" decoding="async" width="605" height="429" src="assets/graphic-16.webp" alt="Solar · Photovoltaic systems" data-ru-alt="Solar · Солнечные энергосистемы"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 429"><img loading="lazy" decoding="async" width="605" height="429" src="assets/graphic-17.webp" alt="Leya · Residential floor plans" data-ru-alt="Leya · Планировки квартир"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 427"><img loading="lazy" decoding="async" width="605" height="427" src="assets/graphic-18.webp" alt="Zerde · Green birthday card" data-ru-alt="Zerde · Зелёная открытка ко дню рождения"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 427"><img loading="lazy" decoding="async" width="605" height="427" src="assets/graphic-19.webp" alt="Zerde · Orange birthday card" data-ru-alt="Zerde · Оранжевая открытка ко дню рождения"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 428"><img loading="lazy" decoding="async" width="605" height="428" src="assets/graphic-20.webp" alt="Zerde · Blue birthday card" data-ru-alt="Zerde · Синяя открытка ко дню рождения"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 428"><img loading="lazy" decoding="async" width="605" height="428" src="assets/graphic-21.webp" alt="Zerde · Burgundy birthday card" data-ru-alt="Zerde · Бордовая открытка ко дню рождения"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 764"><img loading="lazy" decoding="async" width="1226" height="764" src="assets/graphic-22.webp" alt="Restaurant table displays" data-ru-alt="Настольные рекламные стойки для ресторана"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1319"><img loading="lazy" decoding="async" width="1226" height="1319" src="assets/graphic-23.webp" alt="Coffee Boom · Food and drink menus" data-ru-alt="Coffee Boom · Меню блюд и напитков"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 778"><img loading="lazy" decoding="async" width="605" height="778" src="assets/graphic-24.webp" alt="Astana Parkour Association" data-ru-alt="Ассоциация паркура Астаны"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 778"><img loading="lazy" decoding="async" width="605" height="778" src="assets/graphic-25.webp" alt="Sputnik · Food delivery advertising" data-ru-alt="Sputnik · Реклама доставки еды"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-26.webp" alt="Restaurant identity and menu" data-ru-alt="Фирменный стиль и меню ресторана"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-27.webp" alt="KGT · Real estate brand materials" data-ru-alt="KGT · Фирменные материалы для рынка недвижимости"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-28.webp" alt="Hospitality and retail print designs" data-ru-alt="Полиграфия для гостиниц и магазинов"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-29.webp" alt="Corporate recruitment materials" data-ru-alt="Материалы для подбора персонала"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-30.webp" alt="Orgprom Klass · Stationery and certificates" data-ru-alt="Orgprom Klass · Фирменные бланки и сертификаты"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-31.webp" alt="Hard Beton · Brand identity" data-ru-alt="Hard Beton · Фирменный стиль"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-32.webp" alt="MCC · Metal construction branding" data-ru-alt="MCC · Брендинг компании по производству металлоконструкций"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-33.webp" alt="Business stationery and certificates" data-ru-alt="Деловая полиграфия и сертификаты"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-34.webp" alt="Leya · Real estate advertising" data-ru-alt="Leya · Реклама недвижимости"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-35.webp" alt="Stroyklass · Corporate identity" data-ru-alt="Stroyklass · Фирменный стиль"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-36.webp" alt="Aq Otau · Property advertising" data-ru-alt="Aq Otau · Реклама недвижимости"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-37.webp" alt="EF · Corporate stationery" data-ru-alt="EF · Деловая полиграфия"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-38.webp" alt="Sáttilik · Brand development" data-ru-alt="Sáttilik · Разработка фирменного стиля"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 639"><img loading="lazy" decoding="async" width="1226" height="639" src="assets/graphic-39.webp" alt="Maksat · City skyline greeting card" data-ru-alt="Maksat · Поздравительная открытка с панорамой города"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 638"><img loading="lazy" decoding="async" width="1226" height="638" src="assets/graphic-40.webp" alt="Maksat · Independence Day greeting card" data-ru-alt="Maksat · Открытка ко Дню независимости"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 1227"><img loading="lazy" decoding="async" width="1226" height="1227" src="assets/graphic-41.webp" alt="Malibu · Restaurant promotions" data-ru-alt="Malibu · Реклама ресторана"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 819"><img loading="lazy" decoding="async" width="1226" height="819" src="assets/graphic-42.webp" alt="Country house · Architectural presentation" data-ru-alt="Презентация проекта загородного дома"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 585"><img loading="lazy" decoding="async" width="1226" height="585" src="assets/graphic-43.webp" alt="Outdoor café kiosk · 3D render" data-ru-alt="Уличное кафе · 3D-визуализация"></button>
+        </div>
+        <div class="work-row" style="--cols:398fr 398fr 398fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:398 / 196"><img loading="lazy" decoding="async" width="398" height="196" src="assets/graphic-44.webp" alt="Kiosk · Street approach" data-ru-alt="Киоск · Вид со стороны улицы"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:398 / 196"><img loading="lazy" decoding="async" width="398" height="196" src="assets/graphic-45.webp" alt="Kiosk · Side view" data-ru-alt="Киоск · Вид сбоку"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:398 / 196"><img loading="lazy" decoding="async" width="398" height="196" src="assets/graphic-46.webp" alt="Kiosk · Walkway" data-ru-alt="Киоск · Пешеходная дорожка"></button>
+        </div>
+        <div class="work-row" style="--cols:397fr 398fr 397fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:397 / 196"><img loading="lazy" decoding="async" width="397" height="196" src="assets/graphic-47.webp" alt="Kiosk · Front view" data-ru-alt="Киоск · Вид спереди"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:398 / 196"><img loading="lazy" decoding="async" width="398" height="196" src="assets/graphic-48.webp" alt="Kiosk · Counter" data-ru-alt="Киоск · Прилавок"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:397 / 196"><img loading="lazy" decoding="async" width="397" height="196" src="assets/graphic-49.webp" alt="Kiosk · Aerial view" data-ru-alt="Киоск · Вид сверху"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 619"><img loading="lazy" decoding="async" width="605" height="619" src="assets/graphic-50.webp" alt="Talapker Boxing School · Light logo" data-ru-alt="Школа бокса Talapker · Светлый логотип"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 619"><img loading="lazy" decoding="async" width="605" height="619" src="assets/graphic-51.webp" alt="Talapker Boxing School · Dark logo" data-ru-alt="Школа бокса Talapker · Тёмный логотип"></button>
+        </div>
+        <div class="work-row" style="--cols:499fr 712fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:499 / 522"><img loading="lazy" decoding="async" width="499" height="522" src="assets/graphic-52.webp" alt="Etazhi · Property leaflet" data-ru-alt="Этажи · Рекламная листовка"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:712 / 522"><img loading="lazy" decoding="async" width="712" height="522" src="assets/graphic-53.webp" alt="Etazhi · Rental campaign" data-ru-alt="Этажи · Реклама аренды жилья"></button>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 615"><img loading="lazy" decoding="async" width="1226" height="615" src="assets/graphic-54.webp" alt="Printed shopping bags" data-ru-alt="Пакеты с печатью"></button>
+        </div>
+      </div>
+      <div id="work-print" class="work-wrap" role="tabpanel" aria-labelledby="tab-print" hidden>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 716"><img decoding="async" width="605" height="716" src="assets/print-01.webp" alt="XALVA · Engraved guest book" data-ru-alt="XALVA · Книга отзывов с гравировкой"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 716"><img decoding="async" width="605" height="716" src="assets/print-02.webp" alt="XALVA · Restaurant badges" data-ru-alt="XALVA · Бейджи для ресторана"></button>
+        </div>
+        <div class="work-row" style="--cols:399fr 398fr 397fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:399 / 473"><img decoding="async" width="399" height="473" src="assets/print-03.webp" alt="Loto Club · Name badges" data-ru-alt="Loto Club · Именные бейджи"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:398 / 473"><img loading="lazy" decoding="async" width="398" height="473" src="assets/print-04.webp" alt="Engraved magnetic badge" data-ru-alt="Магнитный бейдж с гравировкой"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:397 / 473"><img loading="lazy" decoding="async" width="397" height="473" src="assets/print-05.webp" alt="Personalized name badge" data-ru-alt="Именной бейдж"></button>
+        </div>
+        <div class="work-row" style="--cols:813fr 397fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:813 / 524"><img loading="lazy" decoding="async" width="813" height="524" src="assets/print-06.webp" alt="Wooden birth keepsake frame" data-ru-alt="Деревянная фоторамка с метрикой ребёнка"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:397 / 524"><img loading="lazy" decoding="async" width="397" height="524" src="assets/print-07.webp" alt="Custom photo frame inserts" data-ru-alt="Вставки для фоторамок"></button>
+        </div>
+        <div class="work-row" style="--cols:813fr 397fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:813 / 534"><img loading="lazy" decoding="async" width="813" height="534" src="assets/print-08.webp" alt="Personalized wooden photo frame" data-ru-alt="Именная фоторамка из дерева"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:397 / 534"><img loading="lazy" decoding="async" width="397" height="534" src="assets/print-09.webp" alt="Engraved wooden baby calendar" data-ru-alt="Деревянный календарь с датой рождения ребёнка"></button>
+        </div>
+        <div class="work-row" style="--cols:813fr 397fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:813 / 555"><img loading="lazy" decoding="async" width="813" height="555" src="assets/print-10.webp" alt="Gymnastics medal display" data-ru-alt="Медальница для гимнастики"></button>
+          <div class="work-stack">
+            <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:397 / 262"><img loading="lazy" decoding="async" width="397" height="262" src="assets/print-11.webp" alt="Wooden clock" data-ru-alt="Деревянные часы"></button>
+            <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:397 / 277"><img loading="lazy" decoding="async" width="397" height="277" src="assets/print-12.webp" alt="Hotel door hangers" data-ru-alt="Дверные таблички для отеля"></button>
+          </div>
+        </div>
+        <div class="work-row" style="--cols:1226fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:1226 / 756"><img loading="lazy" decoding="async" width="1226" height="756" src="assets/print-13.webp" alt="Pharmacy · Exterior lettering" data-ru-alt="Аптека · Объёмные буквы на фасаде"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 416"><img loading="lazy" decoding="async" width="605" height="416" src="assets/print-14.webp" alt="Pharmacy · Entrance signage" data-ru-alt="Аптека · Вывеска у входа"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 416"><img loading="lazy" decoding="async" width="605" height="416" src="assets/print-15.webp" alt="Pharmacy · Street view" data-ru-alt="Аптека · Вид с улицы"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 256"><img loading="lazy" decoding="async" width="605" height="256" src="assets/print-16.webp" alt="Dental clinic · Exterior sign" data-ru-alt="Стоматология · Фасадная вывеска"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 256"><img loading="lazy" decoding="async" width="605" height="256" src="assets/print-17.webp" alt="Optician · Illuminated sign" data-ru-alt="Оптика · Световая вывеска"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 286"><img loading="lazy" decoding="async" width="605" height="286" src="assets/print-18.webp" alt="Yin Yang · Illuminated lettering" data-ru-alt="Инь Ян · Световые буквы"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 286"><img loading="lazy" decoding="async" width="605" height="286" src="assets/print-19.webp" alt="Restaurant · Fascia sign" data-ru-alt="Ресторан · Фасадная вывеска"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 311"><img loading="lazy" decoding="async" width="605" height="311" src="assets/print-20.webp" alt="Küchen Hof · Daytime sign" data-ru-alt="Küchen Hof · Вывеска днём"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 311"><img loading="lazy" decoding="async" width="605" height="311" src="assets/print-21.webp" alt="Küchen Hof · Night lighting" data-ru-alt="Küchen Hof · Ночная подсветка"></button>
+        </div>
+        <div class="work-row" style="--cols:605fr 605fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 520"><img loading="lazy" decoding="async" width="605" height="520" src="assets/print-22.webp" alt="Model parking garage · Lighting" data-ru-alt="Макет паркинга · Подсветка"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:605 / 520"><img loading="lazy" decoding="async" width="605" height="520" src="assets/print-23.webp" alt="Model parking garage · Top view" data-ru-alt="Макет паркинга · Вид сверху"></button>
+        </div>
+        <div class="work-row" style="--cols:296fr 296fr 296fr 296fr">
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:296 / 253"><img loading="lazy" decoding="async" width="296" height="253" src="assets/print-24.webp" alt="Model garage · Side lighting" data-ru-alt="Макет паркинга · Боковая подсветка"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:296 / 253"><img loading="lazy" decoding="async" width="296" height="253" src="assets/print-25.webp" alt="Model garage · Ramp" data-ru-alt="Макет паркинга · Пандус"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:296 / 253"><img loading="lazy" decoding="async" width="296" height="253" src="assets/print-26.webp" alt="Model garage · Upper level" data-ru-alt="Макет паркинга · Верхний уровень"></button>
+          <button type="button" class="work-tile" aria-haspopup="dialog" style="--ratio:296 / 253"><img loading="lazy" decoding="async" width="296" height="253" src="assets/print-27.webp" alt="Model garage · Street level" data-ru-alt="Макет паркинга · Нижний уровень"></button>
+        </div>
+      </div>
+      <button class="work-top" type="button" aria-label="Back to top" data-ru-aria-label="Наверх" title="Back to top" data-ru-title="Наверх">
+        <img src="assets/up.svg" alt="">
+      </button>
+    </section>
+    <section id="certificates" class="page" aria-labelledby="cert-heading">
+      <h1 class="reader" id="cert-heading" data-ru="Сертификаты">Certificates</h1>
+      <div class="cert-list">
+        <button type="button" aria-haspopup="dialog" aria-label="Enlarge BITLAB Academy certificate" data-ru-aria-label="Увеличить сертификат BITLAB Academy">
+          <img src="assets/bitlab.webp" width="906" height="667" alt="BITLAB Academy · UX/UI Design · Yerlan Kurmanov · 24 March 2023" data-ru-alt="BITLAB Academy · UX/UI-дизайн · Ерлан Курманов · 24 марта 2023 года">
+        </button>
+        <button type="button" aria-haspopup="dialog" aria-label="Enlarge alabs.academy certificate" data-ru-aria-label="Увеличить сертификат alabs.academy">
+          <img src="assets/alabs.webp" width="906" height="651" alt="alabs.academy · UX/UI Design · Yerlan Kurmanov · 24 May 2024" data-ru-alt="alabs.academy · UX/UI-дизайн · Ерлан Курманов · 24 мая 2024 года">
+        </button>
+      </div>
+    </section>
+  </main>
+  <dialog id="contacts" aria-labelledby="contact-title" aria-describedby="contact-info">
+    <div class="contact-content">
+      <div class="contact-heading">
+        <h2 id="contact-title" data-ru="Связаться со мной">Contact me</h2>
+        <button type="button" aria-label="Close contacts" data-ru-aria-label="Закрыть контакты" autofocus><img src="assets/close.svg" alt="" width="24" height="24"></button>
+      </div>
+      <p id="contact-info" data-ru="Напишите мне на почту или в Telegram.">Email me or message me on Telegram.</p>
+      <div class="contact-links">
+        <div class="email-row">
+          <a href="mailto:Kurmanov2501@ya.ru"><img src="assets/mail.svg" alt="Email" data-ru-alt="Электронная почта" width="32" height="32"><span id="email-address">Kurmanov2501@ya.ru</span></a>
+          <button type="button" id="copy-email" aria-label="Copy email address" data-ru-aria-label="Скопировать адрес почты" title="Copy email address" data-ru-title="Скопировать адрес почты">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <g class="copy-icon">
+                <rect x="8" y="8" width="13" height="14" rx="2"/>
+                <path d="M5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </g>
+              <path class="check-icon" d="m4 12 5 5L20 6"/>
+            </svg>
+          </button>
+        </div>
+        <a id="telegram" href="https://t.me/E_Kurmanov" target="_blank" rel="noopener noreferrer"><img src="assets/telegram.svg" alt="Telegram" width="32" height="32"><span>@E_Kurmanov</span></a>
+      </div>
+      <p id="copy-status" role="status"></p>
+    </div>
+  </dialog>
+      <dialog id="viewer" aria-label="Image viewer" data-ru-aria-label="Просмотр изображений">
+        <div class="viewer-bar">
+          <span aria-live="polite" class="viewer-count"></span>
+          <button type="button" aria-label="Previous image" data-ru-aria-label="Предыдущее изображение" data-action="prev">&#8592;</button>
+          <button type="button" aria-label="Next image" data-ru-aria-label="Следующее изображение" data-action="next">&#8594;</button>
+          <button type="button" aria-label="Close" data-ru-aria-label="Закрыть" data-action="close" autofocus>&#215;</button>
+        </div>
+        <div class="viewer-body"><img alt="" draggable="false"></div>
+        <p class="viewer-description" aria-live="polite"></p>
+      </dialog>
+
+  <footer>
+    <div class="wrap">
+      <a href="#home" data-ru="Портфолио">Portfolio</a>
+      <p>© 2025 <span lang="en" translate="no">Yerlan Kurmanov</span>. <span data-ru="Все права защищены.">All rights reserved.</span></p>
+    </div>
+  </footer>
+</body>
+</html>
